@@ -1,0 +1,9 @@
+name: EvergreenQuestUtils
+version: '1.0.0'
+main: ever.green.questutils.EvergreenQuestUtilsPlugin
+api-version: '1.21'
+depend:
+  - Quests
+authors:
+  - Evergreen
+description: Standalone custom Quests task types for Evergreen (kept separate from PerchExtras so hot-reloading PerchExtras never disrupts Quests).
